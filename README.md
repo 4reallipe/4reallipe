@@ -8,8 +8,6 @@
 
 Atualmente curso **Ensino Médio integrado ao Técnico em Informática para Internet** na **ETEC de Santa Isabel**.
 
-Estou começando minha jornada no desenvolvimento de software e estudando principalmente **HTML, CSS, Git e Python**. Ainda estou descobrindo qual área da tecnologia mais combina comigo — e, por enquanto, estou curtindo aprender um pouco de tudo.
-
 ---
 
 ## 🚀 Atualmente estudando
@@ -24,12 +22,6 @@ Estou começando minha jornada no desenvolvimento de software e estudando princi
 - 🧠 Lógica de programação<br>
 - 💻 Desenvolvimento Web<br>
 - 📘 Linguagem C<br>
-
----
-
-## 🎯 Objetivo
-
-Quero evoluir cada vez mais na programação, criar meus próprios projetos e, no futuro, trabalhar profissionalmente com tecnologia.
 
 ---
 
