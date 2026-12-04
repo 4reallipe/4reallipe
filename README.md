@@ -1,6 +1,9 @@
 <div align="justify">
   
-# 👨‍💻 Lucas Felipe
+<img width="100%" height="auto" alt="pinterest_302444931234132040" src="https://github.com/user-attachments/assets/f05a5b40-c354-477e-a2f5-498bd76efc24" />
+
+# Lucas Felipe
+<br>
 
 **`Estudante de Informática`** **`ETEC`** **`Desenvolvedor em formação`**
 
