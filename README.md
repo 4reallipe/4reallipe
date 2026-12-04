@@ -5,11 +5,11 @@
   
 </p>
 
-<br>
 
 <div align=center>
   
-  "Impossible n'est pas français"<br>
+  **"Impossible n'est pas français"**
+  <br>
   \- Napoleon Bonaparte.
 
   **`Estudante de Informática`**&nbsp;&nbsp;**`ETEC`**&nbsp;&nbsp;**`Curso em Vídeo`**
